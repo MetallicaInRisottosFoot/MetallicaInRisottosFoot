@@ -26,6 +26,8 @@ thats it i think check rentry or whatevers linked for more
 
 </details>
 
+i know nobody looking at my profile will properly read this but please dont send hate regarding anything i identify with or support (i dont identify or support with anything problematic but some people have different opinions on the matter) but again please keep it to yourself , i have a mental health condition associated with severe paranoia so getting hate messages isnt pleasant for me
+
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=q0racsfnw7djk1orr25r8769o&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=true&bar_color=ffffff&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=q0racsfnw7djk1orr25r8769o&redirect=true)
 
 https://github.com/user-attachments/assets/61ede26a-cd25-4b43-8013-2dcd51a20b8a
