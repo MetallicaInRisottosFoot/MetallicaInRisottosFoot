@@ -16,7 +16,7 @@ i go by sacred and a bunch of other names that are scattered across , pronouns r
 
 taken by my !!!!!!husbandwifepartner allthethings dont be weird ok
 
-im all for spreading love and joy treat me the way you want to be treated
+im all for spreading love and joy treat me the way you want to be treated but making friends with me is hard because im a paranoid schizophrenic sorry
 
 i dont have a huge dni but dooo NOT interact if you use sch*zo casually , its a slur towards schizospec people and most people who throw it around on here are probably NOT !! schizospec , also if you use calling someone schizophrenic as an insult or a joke ,ultra woke but its disrespectful lmaoo!!
 
